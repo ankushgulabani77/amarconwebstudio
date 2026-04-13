@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Amarcon Web Studio — Handcrafted Digital Solutions</title>
+    <meta name="description" content="Amarcon Web Studio builds premium websites for small and medium businesses. Get found online, grow your brand. Based in Belgaum, Karnataka.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursor-follower"></div>
+
+<!-- Grain Overlay -->
+<div class="grain"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+    <div class="header-inner">
+        <a href="#" class="header-logo">
+            <img src="assets/images/logo.png" alt="Amarcon Web Studio" class="logo-img">
+            <div class="header-brand-text">
+                <span class="header-brand-name">Amarcon Web Studio</span>
+                <span class="header-brand-by">by Ankush Gulabani</span>
+            </div>
+        </a>
+        <nav class="header-nav" id="headerNav">
+            <a href="#services" class="nav-link magnetic">Services</a>
+            <a href="#work" class="nav-link magnetic">Work</a>
+            <a href="#about" class="nav-link magnetic">About</a>
+            <a href="#contact" class="nav-link magnetic">Contact</a>
+        </nav>
+        <a href="#contact" class="btn-cta magnetic" id="headerCta">
+            <span>Let's Talk</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <button class="menu-btn" id="menuBtn" aria-label="Menu">
+            <span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+    <nav class="mobile-nav">
+        <a href="#services" class="mobile-nav-link">Services</a>
+        <a href="#work" class="mobile-nav-link">Work</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+    </nav>
+    <div class="mobile-contact">
+        <a href="https://wa.me/919035045077">+91 90350 45077</a>
+    </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+    <!-- 3D Black Dots Grain Background -->
+    <canvas id="heroDotsCanvas" class="hero-dots-canvas" aria-hidden="true"></canvas>
+
+    <div class="hero-video-stack">
+        <div class="video-card card-1">
+            <video src="assets/videos/WhatsApp%20Video%202026-04-13%20at%2011.00.43%20AM.mp4" autoplay loop muted playsinline></video>
+        </div>
+        <div class="video-card card-2">
+            <video src="assets/videos/WhatsApp%20Video%202026-04-13%20at%2011.00.43%20AM%20(1).mp4" autoplay loop muted playsinline></video>
+        </div>
+        <div class="video-card card-3">
+            <video src="assets/videos/WhatsApp%20Video%202026-04-13%20at%2011.00.43%20AM%20(2).mp4" autoplay loop muted playsinline></video>
+        </div>
+    </div>
+
+    <div class="hero-content">
+        <div class="hero-eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>Based in Belgaum, Karnataka</span>
+        </div>
+        <h1 class="hero-title">
+            <span class="hero-line">Handcrafted</span>
+            <span class="hero-line accent">Digital</span>
+            <span class="hero-line">Solutions.</span>
+        </h1>
+        <div class="hero-sub">
+            <p>We build fast, beautiful websites that help<br>small businesses get found and grow online.</p>
+            <div class="hero-actions">
+                <a href="#work" class="btn-primary magnetic">
+                    <span>See Our Work</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+                <a href="#contact" class="btn-ghost magnetic">Start a Project</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-bottom">
+        <div class="hero-stats">
+            <div class="stat">
+                <strong>10+</strong><span>Websites Live</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <strong>100%</strong><span>Happy Clients</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <strong>Fast</strong><span>Delivery</span>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+            <span>Scroll</span>
+        </div>
+    </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee-section">
+    <div class="marquee-track" id="marqueeTrack">
+        <div class="marquee-inner">
+            <span>Website Design</span>
+            <span class="marquee-dot">✦</span>
+            <span>Mobile-First Development</span>
+            <span class="marquee-dot">✦</span>
+            <span>SEO & Google Visibility</span>
+            <span class="marquee-dot">✦</span>
+            <span>E-Commerce Stores</span>
+            <span class="marquee-dot">✦</span>
+            <span>Ongoing Support</span>
+            <span class="marquee-dot">✦</span>
+            <span>Amarcon Web Studio</span>
+            <span class="marquee-dot">✦</span>
+            <span>Website Design</span>
+            <span class="marquee-dot">✦</span>
+            <span>Mobile-First Development</span>
+            <span class="marquee-dot">✦</span>
+            <span>SEO & Google Visibility</span>
+            <span class="marquee-dot">✦</span>
+            <span>E-Commerce Stores</span>
+            <span class="marquee-dot">✦</span>
+            <span>Ongoing Support</span>
+            <span class="marquee-dot">✦</span>
+            <span>Amarcon Web Studio</span>
+            <span class="marquee-dot">✦</span>
+        </div>
+    </div>
+</div>
+
+<!-- ============ PROMO SECTION ============ -->
+<section class="promo-section" id="promo">
+
+    <!-- Layer 1: Background image -->
+    <div class="ps-bg" style="background-image:url('assets/images/banner-3d-bg.png')"></div>
+
+    <!-- Layer 2: Dark overlay -->
+    <div class="ps-overlay"></div>
+
+    <!-- Layer 3: 3D animated decorations (purely visual, no interaction) -->
+    <div class="ps-deco" aria-hidden="true">
+        <!-- Gyroscope rings -->
+        <div class="ps-ring ps-ring-1"></div>
+        <div class="ps-ring ps-ring-2"></div>
+        <div class="ps-ring ps-ring-3"></div>
+        <div class="ps-ring-core"></div>
+        <!-- Cube -->
+        <div class="ps-cube">
+            <div class="psc-face psc-front"></div>
+            <div class="psc-face psc-back"></div>
+            <div class="psc-face psc-left"></div>
+            <div class="psc-face psc-right"></div>
+            <div class="psc-face psc-top"></div>
+            <div class="psc-face psc-bottom"></div>
+        </div>
+        <!-- Glow orbs -->
+        <div class="ps-orb-a"></div>
+        <div class="ps-orb-b"></div>
+        <!-- Particle canvas -->
+        <canvas id="psCanvas"></canvas>
+    </div>
+
+    <!-- Layer 4: CONTENT — always on top -->
+    <div class="ps-body">
+        <!-- Left: Text -->
+        <div class="ps-text">
+            <span class="ps-badge">
+                <span class="ps-dot"></span>
+                Limited Time Offer
+            </span>
+            <h2 class="ps-head">
+                Get Your Business a
+                <span class="ps-accent">Professional Website</span>
+            </h2>
+            <p class="ps-desc">Stand out online. Built fast. Delivered in Belgaum, Karnataka.</p>
+        </div>
+
+        <!-- Right: Price card -->
+        <div class="ps-card">
+            <div class="ps-card-glow"></div>
+            <p class="ps-card-label">Starting from</p>
+            <div class="ps-price">
+                <span class="ps-rupee">₹</span>
+                <span class="ps-amount">2,999</span>
+                <span class="ps-dash">/–</span>
+            </div>
+            <p class="ps-features">One-time payment &nbsp;·&nbsp; 5 pages &nbsp;·&nbsp; Mobile-ready &nbsp;·&nbsp; WhatsApp button</p>
+            <a href="#contact" class="ps-btn-primary">
+                Claim This Offer
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="https://wa.me/919035045077" class="ps-btn-wa">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                WhatsApp Now
+            </a>
+        </div>
+    </div>
+
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="services">
+    <div class="services-header container">
+        <span class="label">What We Do</span>
+        <h2 class="section-title">Everything your business<br>needs to grow online.</h2>
+    </div>
+
+    <div class="services-list">
+        <div class="service-item" data-index="01">
+            <div class="service-number">01</div>
+            <div class="service-content">
+                <h3>Website Design &amp; Development</h3>
+                <p>Clean, modern websites that look stunning on every device. From landing pages to full business sites — fully custom, no templates.</p>
+            </div>
+            <div class="service-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div class="service-arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+        </div>
+
+        <div class="service-item" data-index="02">
+            <div class="service-number">02</div>
+            <div class="service-content">
+                <h3>Google Visibility (SEO)</h3>
+                <p>We set up your site so it ranks on Google for searches in your city. More visibility = more customers.</p>
+            </div>
+            <div class="service-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <div class="service-arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+        </div>
+
+        <div class="service-item" data-index="03">
+            <div class="service-number">03</div>
+            <div class="service-content">
+                <h3>E-Commerce &amp; Online Stores</h3>
+                <p>Sell your products 24/7. We build online shops that are easy to manage, fast, and built to convert browsers into buyers.</p>
+            </div>
+            <div class="service-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </div>
+            <div class="service-arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+        </div>
+
+        <div class="service-item" data-index="04">
+            <div class="service-number">04</div>
+            <div class="service-content">
+                <h3>Maintenance &amp; Ongoing Support</h3>
+                <p>We don't disappear after launch. Updates, changes, and new features — we're your long-term digital partner.</p>
+            </div>
+            <div class="service-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="service-arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="work" id="work">
+    <div class="work-header container">
+        <span class="label">Selected Work</span>
+        <h2 class="section-title">Real websites.<br>Real businesses.</h2>
+    </div>
+
+    <!-- Hover image follower -->
+    <div class="work-image-follower" id="workFollower">
+        <div class="follower-img" id="followerImg">
+            <img id="followerImgEl" src="" alt="">
+        </div>
+    </div>
+
+    <div class="work-list">
+        <a class="work-item"
+            href="https://aws-fashion.vercel.app/"
+            target="_blank" rel="noopener"
+            data-img="assets/images/portfolio-1.png"
+            data-year="2024"
+            data-type="Fashion">
+            <div class="work-item-left">
+                <span class="work-count">01</span>
+                <div class="work-item-info">
+                    <h3>AWS Fashion</h3>
+                    <span>Premium E-Commerce</span>
+                </div>
+            </div>
+            <div class="work-item-right">
+                <span class="work-tag">Fashion</span>
+                <span class="work-year">2024</span>
+                <svg class="work-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+        </a>
+
+        <a class="work-item"
+            href="https://aws-constructions.vercel.app/"
+            target="_blank" rel="noopener"
+            data-img="assets/images/portfolio-2.png"
+            data-year="2024"
+            data-type="Construction">
+            <div class="work-item-left">
+                <span class="work-count">02</span>
+                <div class="work-item-info">
+                    <h3>AWS Constructions</h3>
+                    <span>Real Estate & Builders</span>
+                </div>
+            </div>
+            <div class="work-item-right">
+                <span class="work-tag">Construction</span>
+                <span class="work-year">2024</span>
+                <svg class="work-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+        </a>
+
+        <a class="work-item"
+            href="https://aws-interior.vercel.app/"
+            target="_blank" rel="noopener"
+            data-img="assets/images/portfolio-3.png"
+            data-year="2024"
+            data-type="Interior Design">
+            <div class="work-item-left">
+                <span class="work-count">03</span>
+                <div class="work-item-info">
+                    <h3>AWS Interior</h3>
+                    <span>Luxury Interior Design</span>
+                </div>
+            </div>
+            <div class="work-item-right">
+                <span class="work-tag">Interior</span>
+                <span class="work-year">2024</span>
+                <svg class="work-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+        </a>
+
+        <div class="work-item work-item-cta">
+            <div class="work-item-left">
+                <span class="work-count">04</span>
+                <div class="work-item-info">
+                    <h3>Your Business</h3>
+                    <span>Let's build something great</span>
+                </div>
+            </div>
+            <div class="work-item-right">
+                <a href="#contact" class="btn-primary magnetic">
+                    <span>Start Project</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ MARQUEE 2 (reversed) ============ -->
+<div class="marquee-section marquee-reverse">
+    <div class="marquee-track" id="marqueeTrack2">
+        <div class="marquee-inner">
+            <span>Belgaum</span>
+            <span class="marquee-dot">✦</span>
+            <span>Karnataka</span>
+            <span class="marquee-dot">✦</span>
+            <span>India</span>
+            <span class="marquee-dot">✦</span>
+            <span>Ankush Gulabani</span>
+            <span class="marquee-dot">✦</span>
+            <span>Small Business Growth</span>
+            <span class="marquee-dot">✦</span>
+            <span>Premium Websites</span>
+            <span class="marquee-dot">✦</span>
+            <span>Belgaum</span>
+            <span class="marquee-dot">✦</span>
+            <span>Karnataka</span>
+            <span class="marquee-dot">✦</span>
+            <span>India</span>
+            <span class="marquee-dot">✦</span>
+            <span>Ankush Gulabani</span>
+            <span class="marquee-dot">✦</span>
+            <span>Small Business Growth</span>
+            <span class="marquee-dot">✦</span>
+            <span>Premium Websites</span>
+            <span class="marquee-dot">✦</span>
+        </div>
+    </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+    <div class="container about-wrapper">
+        <div class="about-left">
+            <span class="label">The Founder</span>
+            <h2 class="section-title">Built with purpose,<br>for real businesses.</h2>
+        </div>
+        <div class="about-right">
+            <blockquote class="founder-quote">
+                "Too many great local businesses are invisible online — not because they're not good, but because they don't have a proper website. I started Amarcon Web Studio to change that."
+            </blockquote>
+            <div class="founder-bio">
+                <div class="founder-avatar">AG</div>
+                <div>
+                    <strong>Ankush Gulabani</strong>
+                    <span>Founder, Amarcon Web Studio</span>
+                </div>
+            </div>
+            <div class="about-tags">
+                <span class="tag">Website Design</span>
+                <span class="tag">SEO</span>
+                <span class="tag">E-Commerce</span>
+                <span class="tag">Mobile-First</span>
+                <span class="tag">Belgaum</span>
+                <span class="tag">Fast Delivery</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="pricing" id="pricing">
+    <div class="pricing-header container">
+        <span class="label">Service Plans</span>
+        <h2 class="section-title">Transparent pricing,<br>zero surprises.</h2>
+        <p class="pricing-sub">Choose the plan that fits your business — or start with our limited launch offer.</p>
+    </div>
+
+    <!-- ★ HERO LAUNCH OFFER CARD (full-width, dark) -->
+    <div class="container">
+        <div class="launch-card">
+            <!-- Animated bg rings -->
+            <div class="lc-ring lc-ring-1"></div>
+            <div class="lc-ring lc-ring-2"></div>
+            <div class="lc-orb"></div>
+
+            <div class="lc-badge">
+                <span class="lc-dot"></span>
+                Limited — First 10 Businesses This Month Only
+            </div>
+
+            <div class="lc-body">
+                <div class="lc-left">
+                    <h3 class="lc-title">The "Zero-Burden" Launch Offer</h3>
+                    <p class="lc-tagline">One-Time Investment. Lifetime Growth.</p>
+                    <p class="lc-desc">Stop worrying about monthly bills. Get a high-performance website with everything included for one flat fee.</p>
+
+                    <ul class="lc-features">
+                        <li><span class="lc-icon">🌐</span> Domain as per selection</li>
+                        <li><span class="lc-icon">📄</span> Up to 5 Pages — Home, Services, Gallery, About, Contact</li>
+                        <li><span class="lc-icon">📱</span> Mobile-First Design — beautiful on every screen</li>
+                        <li><span class="lc-icon">💬</span> WhatsApp Lead Generation — connect with customers instantly</li>
+                        <li><span class="lc-icon">🚀</span> 24-Hour Deployment — online faster than your competition</li>
+                    </ul>
+
+                    <div class="lc-maintenance">
+                        <p class="lc-maint-title">🛠️ Maintenance On Your Terms</p>
+                        <div class="lc-maint-row">
+                            <span>Monthly Maintenance</span>
+                            <strong class="lc-zero">₹0</strong>
+                        </div>
+                        <div class="lc-maint-row">
+                            <span>Pay-Per-Update</span>
+                            <strong>Only ₹500 / page</strong>
+                        </div>
+                        <p class="lc-maint-note">Only pay when you need to change content or add new photos.</p>
+                    </div>
+                </div>
+
+                <div class="lc-right">
+                    <div class="lc-price-block">
+                        <p class="lc-price-label">All-Inclusive, One-Time</p>
+                        <div class="lc-price">
+                            <span class="lc-cur">₹</span>
+                            <span class="lc-amt">2,999</span>
+                            <span class="lc-slash">/–</span>
+                        </div>
+                        <p class="lc-price-note">No hidden costs · No monthly fees · No commitment</p>
+                    </div>
+                    <a href="#contact" class="lc-btn magnetic">
+                        Claim This Offer
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                    <a href="https://wa.me/919035045077" class="lc-btn-wa magnetic">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        WhatsApp Now
+                    </a>
+                    <p class="lc-scarcity">⚡ Limited to first <strong>10 businesses</strong> this month</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3-column standard plans -->
+    <div class="pricing-grid container">
+
+        <!-- Plan 2: Starter -->
+        <div class="pricing-card">
+            <div class="pricing-card-top">
+                <div class="plan-number">01</div>
+                <h3>The Starter</h3>
+                <span class="plan-ideal">Digital Presence — Best for small businesses & startups</span>
+            </div>
+            <div class="plan-fees">
+                <div class="plan-fee-row">
+                    <span>Setup Fee</span>
+                    <strong class="fee-free">₹0 <em>(Launch Offer)</em></strong>
+                </div>
+                <div class="plan-fee-row">
+                    <span>Monthly Maintenance</span>
+                    <strong>₹2,000 / month</strong>
+                </div>
+            </div>
+            <ul class="pricing-features">
+                <li><span class="check">✓</span> E-Commerce Ready — sell products with full-time support</li>
+                <li><span class="check">✓</span> 3-Page Responsive Design</li>
+                <li><span class="check">✓</span> Domain &amp; Hosting included</li>
+                <li><span class="check">✓</span> WhatsApp Integration</li>
+                <li><span class="check">✓</span> Basic SEO &amp; Google Search Console</li>
+            </ul>
+            <a href="#contact" class="btn-ghost full-width magnetic">Get Started</a>
+        </div>
+
+        <!-- Plan 3: Professional (highlighted) -->
+        <div class="pricing-card popular">
+            <div class="popular-tag">Most Popular</div>
+            <div class="pricing-card-top">
+                <div class="plan-number">02</div>
+                <h3>The Professional</h3>
+                <span class="plan-ideal">Growth &amp; Style — Established businesses with more pages</span>
+            </div>
+            <div class="plan-fees">
+                <div class="plan-fee-row">
+                    <span>Setup Fee</span>
+                    <strong>₹5,000 – ₹7,000</strong>
+                </div>
+                <div class="plan-fee-row">
+                    <span>Monthly Maintenance</span>
+                    <strong>₹500 / month</strong>
+                </div>
+            </div>
+            <ul class="pricing-features">
+                <li><span class="check">✓</span> Up to 8 professionally designed pages</li>
+                <li><span class="check">✓</span> Custom graphics &amp; photography integration</li>
+                <li><span class="check">✓</span> Product/Service galleries &amp; advanced forms</li>
+                <li><span class="check">✓</span> Quarterly design refreshes</li>
+                <li><span class="check">✓</span> Priority Support</li>
+            </ul>
+            <a href="#contact" class="btn-primary full-width magnetic">Get Started</a>
+        </div>
+
+        <!-- Plan 4: Royal/Elite -->
+        <div class="pricing-card pricing-royal">
+            <div class="royal-tag">✦ Premium</div>
+            <div class="pricing-card-top">
+                <div class="plan-number">03</div>
+                <h3>The Royal / Elite</h3>
+                <span class="plan-ideal">3D &amp; Premium — Luxury clients who want the "wow" factor</span>
+            </div>
+            <div class="plan-fees">
+                <div class="plan-fee-row">
+                    <span>Setup Fee</span>
+                    <strong>₹15,000+ <em>(by complexity)</em></strong>
+                </div>
+                <div class="plan-fee-row">
+                    <span>Monthly Maintenance</span>
+                    <strong>₹2,000+ / month</strong>
+                </div>
+            </div>
+            <ul class="pricing-features">
+                <li><span class="check">✓</span> Unlimited pages — Premium Light-Mode aesthetic</li>
+                <li><span class="check">✓</span> 3D Interactive Elements (Three.js / CSS3D)</li>
+                <li><span class="check">✓</span> Signature Grain Cursor &amp; custom UI</li>
+                <li><span class="check">✓</span> Vibrant palettes &amp; high-detail textures</li>
+                <li><span class="check">✓</span> Advanced SEO &amp; monthly performance reports</li>
+                <li><span class="check">✓</span> Dedicated Account Manager</li>
+            </ul>
+            <a href="#contact" class="btn-ghost full-width magnetic">Contact Us</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+    <div class="container contact-wrapper">
+        <div class="contact-left">
+            <span class="label">Get In Touch</span>
+            <h2 class="section-title">Let's build something<br>great together.</h2>
+            <div class="contact-details">
+                <a href="https://wa.me/919035045077" class="contact-link magnetic">
+                    <span class="contact-link-icon">→</span>
+                    <span>WhatsApp: +91 90350 45077</span>
+                </a>
+                <a href="tel:+919035045077" class="contact-link magnetic">
+                    <span class="contact-link-icon">📞</span>
+                    <span>Call: +91 90350 45077</span>
+                </a>
+                <a href="mailto:amarconwebstudio@gmail.com" class="contact-link magnetic">
+                    <span class="contact-link-icon">✉️</span>
+                    <span>amarconwebstudio@gmail.com</span>
+                </a>
+                <a href="https://instagram.com/amarconwebstudio" target="_blank" class="contact-link magnetic">
+                    <span class="contact-link-icon">📸</span>
+                    <span>@amarconwebstudio</span>
+                </a>
+                <div class="contact-link">
+                    <span class="contact-link-icon">📍</span>
+                    <span>Belgaum, Karnataka, India</span>
+                </div>
+            </div>
+        </div>
+        <div class="contact-right">
+            <form id="contactForm" class="contact-form">
+                <div class="form-row">
+                    <input type="text" id="cName" placeholder="Your Name *" required>
+                    <input type="text" id="cBusiness" placeholder="Business Name">
+                </div>
+                <input type="tel" id="cPhone" placeholder="Phone Number *" required>
+                <textarea id="cMessage" rows="5" placeholder="Tell us about your project..."></textarea>
+                <button type="submit" class="btn-primary full-width magnetic">
+                    <span>Send via WhatsApp</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+    <div class="container footer-inner">
+        <div class="footer-left">
+            <a href="#" class="footer-logo">
+                <img src="assets/images/logo.png" alt="Amarcon Web Studio" class="footer-logo-img">
+                <div class="footer-brand-text">
+                    <span class="footer-brand-name">Amarcon Web Studio</span>
+                    <span class="footer-brand-by">by Ankush Gulabani</span>
+                </div>
+            </a>
+            <p>Handcrafted digital solutions<br>for businesses that mean business.</p>
+        </div>
+        <nav class="footer-nav">
+            <a href="#services">Services</a>
+            <a href="#work">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-right">
+            <a href="https://wa.me/919035045077" class="footer-wa magnetic">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                WhatsApp Us
+            </a>
+        </div>
+    </div>
+    <div class="footer-bottom container">
+        <p>© 2025 Amarcon Web Studio · Ankush Gulabani · Belgaum, Karnataka</p>
+        <p>Handcrafted with ♥ in India</p>
+    </div>
+</footer>
+
+<!-- Mobile Bottom Nav -->
+<nav class="mobile-bottom-nav" id="mobileBottomNav">
+    <a href="#home" class="bn-item active" data-section="home">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        <span>Home</span>
+    </a>
+    <a href="#services" class="bn-item" data-section="services">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        <span>Services</span>
+    </a>
+    <a href="#work" class="bn-item" data-section="work">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        <span>Work</span>
+    </a>
+    <a href="#contact" class="bn-item" data-section="contact">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span>Contact</span>
+    </a>
+</nav>
+
+<!-- Floating Actions -->
+<div class="floating-actions">
+    <a href="tel:+919035045077" class="fab-btn fab-call" aria-label="Call Now">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+    <a href="https://wa.me/919035045077" class="fab-btn fab-wa" aria-label="WhatsApp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+</div>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<!-- Lenis -->
+<script src="https://unpkg.com/lenis@1.3.1/dist/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
